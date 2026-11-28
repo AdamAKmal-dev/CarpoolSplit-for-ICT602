@@ -27,6 +27,7 @@ class MainActivity : AppCompatActivity() {
         }
         nav.setOnItemSelectedListener { item ->
             val fragment = when (item.itemId) {
+                R.id.nav_about -> AboutFragment()
                 R.id.nav_calculator -> CalculatorFragment()
                 R.id.nav_last_trip -> LastTripFragment()
                 else -> return@setOnItemSelectedListener false

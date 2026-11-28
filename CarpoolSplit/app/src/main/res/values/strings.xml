@@ -1,3 +1,12 @@
 <resources>
     <string name="app_name">CarpoolSplit</string>
+    <string name="about_title">About CarpoolSplit</string>
+    <string name="about_student_name">Student name: Adam Akmal bin Suhaimi</string>
+    <string name="about_student_number">Student number: 2025225312</string>
+    <string name="about_group">Group: T5CS2703B2</string>
+    <string name="about_programme">Programme code: CS270</string>
+    <string name="about_copyright">© 2026 Adam Akmal bin Suhaimi. Developed for ICT602 Mobile Technology and Development. All rights reserved.</string>
+    <string name="about_github_label">GitHub repository:</string>
+    <string name="about_github_url">https://github.com/AdamAKmal-dev/CarpoolSplit-for-ICT602</string>
+    <string name="about_description">CarpoolSplit helps student drivers split the cost of a carpool trip fairly.</string>
 </resources>
