@@ -25,4 +25,16 @@ class CostCalculatorTest {
         assertEquals(BigDecimal("0.20"), r.perPerson)
         assertEquals("Add a passenger to lower each share.", r.recommendation)
     }
+
+    @Test fun normal_returnMpvWithToll() {
+        val r = CostCalculator.calculate(15.0, 2.05, 3.0, VehicleType.MPV_SUV, true, 4)
+        assertEquals(BigDecimal("12.46"), r.total)
+        assertEquals(BigDecimal("3.20"), r.perPerson)
+    }
+
+    @Test fun boundary_maxDistanceMaxPeople() {
+        val r = CostCalculator.calculate(1000.0, 2.05, 0.0, VehicleType.COMPACT, false, 6)
+        assertEquals(BigDecimal("233.25"), r.total)
+        assertEquals(BigDecimal("38.90"), r.perPerson)
+    }
 }
