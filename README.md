@@ -75,7 +75,7 @@ The unit tests cover the cost rules (`CostCalculatorTest`) and the input validat
 | ![Last trip empty](screenshots/last-trip-before.png) | ![Last trip saved](screenshots/last-trip-saved.png) |
 
 ### Tablet
-| Portrait | Landscape |
+| Landscape | Portrait |
 |---|---|
 | ![Tablet calculator](screenshots/calculator-tab.png) | ![Tablet calculator landscape](screenshots/calculator-tab-rotate.png) |
 
